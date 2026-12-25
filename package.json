@@ -1,0 +1,19 @@
+{
+  "name": "moody-bot",
+  "version": "1.0.0",
+  "description": "Open-source Discord moderation bot built with Node.js, discord.js and SQLite.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy:commands": "node scripts/deploy-commands.js",
+    "check": "node --check src/index.js && node --check src/database.js && node --check src/commands.js && node --check scripts/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0"
+  }
+}
