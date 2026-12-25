@@ -21,4 +21,5 @@ COPY scripts ./scripts
 
 RUN mkdir -p /app/data
 
-CMD ["npm", "start"]
+# Keep the deployed guild commands in sync before the bot connects.
+CMD ["sh", "-c", "npm run deploy:commands && npm start"]
