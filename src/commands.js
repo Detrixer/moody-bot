@@ -182,4 +182,4 @@ const commands = [
   },
 ];
 
-module.exports = commands;
+module.exports = [...commands, ...require('./extra-commands')];
